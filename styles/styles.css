@@ -42,11 +42,20 @@ body.light-mode {
 }
 
 /* Base */
+html {
+  background-color: #101826;
+}
+
+html:has(body.light-mode) {
+  background-color: #F5F7FB;
+}
+
 body {
   margin: 0;
   padding: 0;
   width: 100%;
   min-height: 100dvh;
+  display: flow-root;
   background: var(--background-color);
   color: var(--font-color);
   font-family: 'Inter', sans-serif;
